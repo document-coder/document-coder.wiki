@@ -2,7 +2,7 @@
 
 __Guides for Project Owners:__
 
- - [Manage your `DocumentCoder` project](project_owner_guide)
+ - [Manage your `DocumentCoder` project](Project Owner Guide)
 
 __Guides for Annotators and RAs:__
 
