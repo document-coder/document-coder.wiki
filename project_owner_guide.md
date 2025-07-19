@@ -26,4 +26,4 @@ Go to the "Upload & Manage Docs" page.
  - Click "add a new document collection" to create an collection of documents corresponding to an instance of that policy. (e.g., "example.com privacy policy on 2025-05-16")
  - Click "upload new document" to add a document to a given collection. You can add multiple documents to a single collection.
    - After uploading the document, you can edit any paragraphs that rendered oddly. DocumentCoder accepts most common markdown formatting queues.
-   - **Make sure to "SAVE" the document** using the button at the bottom of the preview.
+   - Click "upload" after checking over the preview. The document is now added to the collection.
